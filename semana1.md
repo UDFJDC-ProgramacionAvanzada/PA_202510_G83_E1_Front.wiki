@@ -1,2 +1,4 @@
 Propuesta individual - Daniela Bustamante Guerra
 [Propuesta Individual](https://udistritaleduco-my.sharepoint.com/:w:/g/personal/dbustamanteg_udistrital_edu_co/Ec1p4wMLEB5Hr9xXU7usLDMBfeMqejBpOBuKj8-_CbmPKg?e=ByRntX)
+
+Documento Propuesta Consolidada - [Propuesta consolidada](https://docs.google.com/document/d/1xQY46X0tZiKOcp-UKXgM0kxmn2lMAYbY9psig1qYteo/edit?usp=sharing)
