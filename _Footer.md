@@ -1,1 +1,0 @@
-Documento proyecto consolidado - [Proyecto consolidado](https://docs.google.com/document/d/1xQY46X0tZiKOcp-UKXgM0kxmn2lMAYbY9psig1qYteo/edit?usp=sharing)
