@@ -9,3 +9,6 @@ Propuesta del proyecto individual Jenifer H:
 
 Propuesta individual - Jose Fernando Ramirez Ortiz:
 [propuesta individual](https://udistritaleduco-my.sharepoint.com/:w:/g/personal/jframirezo_udistrital_edu_co/EXWIWfkoMl9DnZ6Cp2gCgA8Bm745X7f6jsjDwZcUyaRcDQ?e=QOH9Vt)
+
+Propuesta individual - Steven Londoño Hidalgo
+[Propuesta individual](https://drive.google.com/file/d/1yAnMBLg42MJLSc6mjXX0ZTBrIYUg7bIR/view?usp=sharing)
