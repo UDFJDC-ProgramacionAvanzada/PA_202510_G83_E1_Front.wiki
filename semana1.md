@@ -6,3 +6,6 @@ Documento Propuesta Consolidada - [Propuesta consolidada](https://docs.google.co
 
 Propuesta del proyecto individual Jenifer H:
 [Document 13.pdf](https://github.com/user-attachments/files/19274734/Document.13.pdf)
+
+Propuesta individual - Jose Fernando Ramirez Ortiz:
+[propuesta individual] (https://udistritaleduco-my.sharepoint.com/:w:/g/personal/jframirezo_udistrital_edu_co/EXWIWfkoMl9DnZ6Cp2gCgA8Bm745X7f6jsjDwZcUyaRcDQ?e=QOH9Vt)
