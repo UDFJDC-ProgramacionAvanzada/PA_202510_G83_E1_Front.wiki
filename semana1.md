@@ -12,3 +12,5 @@ Propuesta individual - Jose Fernando Ramirez Ortiz:
 
 Propuesta individual - Steven Londoño Hidalgo:
 [Propuesta individual](https://drive.google.com/file/d/1yAnMBLg42MJLSc6mjXX0ZTBrIYUg7bIR/view?usp=sharing)
+
+Link del video propuesta del proyecto:https://youtu.be/M_UkiHpBv-g
