@@ -1,2 +1,2 @@
-Propuesta individual Esteban Arevalo  : 
-[Propuesta Individual Esteban Arevalo.docx](https://github.com/user-attachments/files/19275482/Propuesta.Individual.Esteban.Arevalo.docx)
+Propuesta individual MOCKUP - Steven Londoño : 
+[Propuesta Individual Steven Londoño](https://www.figma.com/design/pjfgUFDGg6N0ZYrzal1LQl/Mock-Up-P-A?node-id=0-1&t=zhmx4R7SFptzwMfc-1)
