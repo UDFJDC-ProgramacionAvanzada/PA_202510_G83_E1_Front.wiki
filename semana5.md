@@ -5,3 +5,5 @@ Propuesta individual MOCKUP - Steven Londoño :
 
 Propuesta individial MOCKUP - Daniela Bustamante:
 [Propuesta Daniela Android ](https://www.figma.com/proto/ORrGELk0At0jLnVEL5AMTb/Dise%C3%B1o-android?node-id=0-1&t=Rmf5hbn3GrKUdlsC-1)
+
+Propuesta individual MOCUP - Esteban Arevalo : https://www.figma.com/proto/E5VJGQtKbkYVuumPlioQPT/Untitled?node-id=0-1&t=LDXO9tTgSjLFcoZG-1
