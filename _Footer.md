@@ -1,1 +1,0 @@
-Propuesta individual MOCKUP -Esteban Arevalo : https://www.figma.com/proto/E5VJGQtKbkYVuumPlioQPT/Untitled?node-id=0-1&t=LDXO9tTgSjLFcoZG-1
