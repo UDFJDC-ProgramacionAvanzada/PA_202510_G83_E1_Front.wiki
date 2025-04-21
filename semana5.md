@@ -7,3 +7,5 @@ Propuesta individial MOCKUP - Daniela Bustamante:
 [Propuesta Daniela Android ](https://www.figma.com/proto/ORrGELk0At0jLnVEL5AMTb/Dise%C3%B1o-android?node-id=0-1&t=Rmf5hbn3GrKUdlsC-1)
 
 Propuesta individual MOCUP - Esteban Arevalo : [Propuesta Individual Esteban Arevalo](https://www.figma.com/design/E5VJGQtKbkYVuumPlioQPT/Mockup-principal?node-id=0-1&m=dev&t=LDXO9tTgSjLFcoZG-1)
+
+Propuesta individual MOCKUP - Jose Ramirez : [Propuesta individual Movil](https://www.figma.com/proto/aMWHrBDuBSUjtGAoJy9RWw/Untitled?node-id=24-31&t=jVNbVNGeHeICwlS2-1)
