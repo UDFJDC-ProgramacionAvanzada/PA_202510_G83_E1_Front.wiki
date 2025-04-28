@@ -9,3 +9,5 @@ Propuesta individial MOCKUP - Daniela Bustamante:
 Propuesta individual MOCUP - Esteban Arevalo : [Propuesta Individual Esteban Arevalo](https://www.figma.com/design/E5VJGQtKbkYVuumPlioQPT/Mockup-principal?node-id=0-1&m=dev&t=LDXO9tTgSjLFcoZG-1)
 
 Propuesta individual MOCKUP - Jose Ramirez : [Propuesta individual Movil](https://www.figma.com/proto/aMWHrBDuBSUjtGAoJy9RWw/Untitled?node-id=24-31&t=jVNbVNGeHeICwlS2-1),[Propuesta individual tablet](https://www.figma.com/proto/aMWHrBDuBSUjtGAoJy9RWw/Untitled?node-id=24-9&t=jVNbVNGeHeICwlS2-1),[Propuesta individual desktop](https://www.figma.com/proto/aMWHrBDuBSUjtGAoJy9RWw/Untitled?node-id=24-36&t=jVNbVNGeHeICwlS2-1)
+
+Propuesta individial MOCKUP - Jenifer Holguin : https://www.figma.com/design/yXOpygr2XXb8Jy81MIqd6v/Untitled?node-id=0-1&t=XmRWF47bcs1pXq2a-1
